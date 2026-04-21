@@ -4,7 +4,7 @@ public class CheckPrime {
 	 public static void main(String[] args) {
 	 boolean val=true;
      Scanner sc=new Scanner(System.in);
-     int num=sc.nextInt();
+     int num=8;
      if(num==1 || num==2){
          System.out.println(num + " it's prime");
          return;
